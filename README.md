@@ -8,6 +8,10 @@ Propuesta de rebranding y rediseño web para [lucapsicologia.com](https://lucaps
 - `marca.html`: hoja de identidad (logotipo, color, tipografía).
 - `favicon.svg`: símbolo de la marca.
 
+## Páginas de servicio (landings)
+
+- `/trauma-apego-emdr-zaragoza/`: psicóloga especialista en trauma, apego y EMDR (landing 0.3).
+
 ## Identidad
 
 Es una evolución de la marca actual, no una ruptura con ella:
