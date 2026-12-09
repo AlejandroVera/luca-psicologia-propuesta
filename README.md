@@ -11,6 +11,7 @@ Propuesta de rebranding y rediseño web para [lucapsicologia.com](https://lucaps
 ## Páginas de servicio (landings)
 
 - `/trauma-apego-emdr-zaragoza/`: psicóloga especialista en trauma, apego y EMDR (landing 0.3).
+- `/duelo-perdidas-zaragoza/`: psicóloga especialista en duelo y pérdidas (landing 0.1).
 
 ## Identidad
 
