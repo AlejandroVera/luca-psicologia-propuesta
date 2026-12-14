@@ -14,6 +14,10 @@ Propuesta de rebranding y rediseño web para [lucapsicologia.com](https://lucaps
 - `/duelo-perdidas-zaragoza/`: psicóloga especialista en duelo y pérdidas (landing 0.1).
 - `/dependencia-emocional-zaragoza/`: psicóloga especialista en dependencia emocional (landing 0.2).
 - `/terapia-pareja-sexologia-zaragoza/`: terapia de pareja y sexología, landing de equipo.
+- `/psicologos-ansiedad-zaragoza/`: ansiedad, landing de equipo.
+- `/psicologos-depresion-zaragoza/`: depresión, landing de equipo.
+- `/psicologa-trastornos-personalidad-zaragoza/`: trastornos de personalidad (Mariana).
+- `/psicoterapia-adolescentes/`: psicoterapia para adolescentes, landing de equipo (misma URL de la web original).
 
 ## Identidad
 
